@@ -66,3 +66,9 @@ Prettier выровнял форматирование. Формат, ESLint, м
 20. Мутация доказывает чувствительность к конкретному изменению. Другие дефекты могут остаться незамеченными.
 
 Набор проверяет API и сохранение данных. Нагрузку и отказ диска он не моделирует.
+
+## Публикация
+
+[Коммит с проверенным кодом 2e5bb96](https://github.com/67mirea-monster67/tip-js-practices/commit/2e5bb966665a0cafa070865121514bb4a785397e) · [Аннотированный тег v1.0.0](https://github.com/67mirea-monster67/tip-js-practices/releases/tag/v1.0.0) · [Успешная проверка GitHub Actions](https://github.com/67mirea-monster67/tip-js-practices/actions/runs/50941697049).
+
+В CI прошли форматирование, ESLint, модульные и HTTP-тесты, проверка покрытия, тесты обеих практик с PostgreSQL и сборка Docker-образа.

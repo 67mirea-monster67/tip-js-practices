@@ -41,3 +41,9 @@ API_HOST и API_PORT задают адрес и порт. В Compose внутр�
 13. Именованный том хранит данные PostgreSQL между заменами контейнера. down -v удаляет том.
 14. Перенос тега сделает одну версию неоднозначной. Исправлению нужна новая версия.
 15. Воспроизводимость подтверждают тег, зафиксированные зависимости, чистая сборка, CI и успешный smoke.
+
+## Публикация
+
+[Коммит с проверенным кодом 2e5bb96](https://github.com/67mirea-monster67/tip-js-practices/commit/2e5bb966665a0cafa070865121514bb4a785397e) · [Аннотированный тег v1.0.0](https://github.com/67mirea-monster67/tip-js-practices/releases/tag/v1.0.0) · [Успешная проверка GitHub Actions](https://github.com/67mirea-monster67/tip-js-practices/actions/runs/50941697049).
+
+В CI прошли форматирование, ESLint, модульные и HTTP-тесты, проверка покрытия, тесты обеих практик с PostgreSQL и сборка Docker-образа.
